@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Color World</title>
+</head>
+<body>
+    <section class="container mx-auto my-10">
+    
+        <div class="grid gap-4">
+            <marquee><h2 class="text-4xl font-semibold">Welcome To Color World</h2></marquee>
+            <button onclick="redColor()" class="cursor-pointer bg-red-600 p-6 font-bold text-4xl text-amber-50 rounded-2xl">Red Color</button>
+            <script>
+                function redColor(){
+                    document.body.style.backgroundColor = 'red';
+                }
+            </script>
+
+            <button onclick="greenColor()" class="cursor-pointer bg-green-600 p-6 font-bold text-4xl text-amber-50 rounded-2xl">Green Color</button>
+            <script>
+                function greenColor() {
+                    document.body.style.backgroundColor = 'green';
+                }
+            </script>
+
+            <button onclick="blackClor()" class="cursor-pointer bg-black p-6 font-bold text-4xl text-amber-50 rounded-2xl">Black Color</button>
+            <script>
+                function blackClor() {
+                    document.body.style.backgroundColor = 'black';
+                }
+            </script>
+
+            <button onclick="orangeColor()"  class="cursor-pointer bg-orange-600 p-6 font-bold text-4xl text-amber-50 rounded-2xl">Orange Color</button>
+            <script>
+                function orangeColor() {
+                    document.body.style.backgroundColor = 'orange';
+                }
+            </script>
+
+            <button onclick="blueColor()" class="cursor-pointer bg-blue-600 p-6 font-bold text-4xl text-amber-50 rounded-2xl">Blue Color</button>
+            <script>
+                function blueColor() {
+                    document.body.style.backgroundColor = 'blue';
+                }
+            </script>
+
+            <button onclick="yellowColor()" class="cursor-pointer bg-yellow-600 p-6 font-bold text-4xl text-amber-50 rounded-2xl">Yellow Color</button>
+            <script>
+                function yellowColor() {
+                    document.body.style.backgroundColor = 'yellow';
+                }
+            </script>
+
+        </div>
+
+    </section>
+    <script src="java.js"></script>
+
+</body>
+</html>
